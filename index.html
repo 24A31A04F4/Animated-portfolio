@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Animated Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <a href="#home" class="logo">My<span>Portfolio.</span></a>
+
+        <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#experience">Experience</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section class="home" id="home">
+        <div class="home-content reveal">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm <span>Tikkam Keerthi Nikhitha</span></h1>
+
+            <h2>I'm a <span class="typing"></span></h2>
+
+            <p>
+                I am an engineering student passionate about programming,
+                software development and creating innovative applications.
+                I enjoy learning new technologies and solving problems.
+            </p>
+
+            <div class="buttons">
+                <a href="#projects" class="btn">View My Work</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+
+            <div class="socials">
+                <a href="https://github.com/24A31A04F4" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            </div>
+        </div>
+
+       <div class="profile-circle reveal">
+    <img src="developer-workspace.png.jpeg" alt="Developer Workspace">
+</div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h2 class="section-title reveal">About <span>Me</span></h2>
+
+        <div class="about-content reveal">
+            <h3>Passionate Software Developer</h3>
+            <p>
+                I am a third-year engineering student interested in
+                software development and programming. I have experience
+                learning web technologies and enjoy building practical
+                projects. My goal is to become a skilled software developer.
+            </p>
+            <a href="#contact" class="btn">Let's Connect</a>
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h2 class="section-title reveal">My <span>Skills</span></h2>
+
+        <div class="skills-grid">
+            <div class="skill-card reveal">
+                <h3>HTML</h3>
+                <div class="progress"><span style="--level:85%"></span></div>
+            </div>
+
+            <div class="skill-card reveal">
+                <h3>CSS</h3>
+                <div class="progress"><span style="--level:75%"></span></div>
+            </div>
+
+            <div class="skill-card reveal">
+                <h3>JavaScript</h3>
+                <div class="progress"><span style="--level:65%"></span></div>
+            </div>
+
+            <div class="skill-card reveal">
+                <h3>Java</h3>
+                <div class="progress"><span style="--level:70%"></span></div>
+            </div>
+
+            <div class="skill-card reveal">
+                <h3>Python</h3>
+                <div class="progress"><span style="--level:60%"></span></div>
+            </div>
+
+            <div class="skill-card reveal">
+                <h3>Git & GitHub</h3>
+                <div class="progress"><span style="--level:65%"></span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <h2 class="section-title reveal">My <span>Projects</span></h2>
+
+        <div class="project-grid">
+            <article class="project-card reveal">
+                <div class="project-icon">🌐</div>
+                <h3>Personal Portfolio</h3>
+                <p>A responsive portfolio website built using HTML and CSS.</p>
+                <a href="https://github.com/24A31A04F4/Java-Programming" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-icon">💻</div>
+                <h3>Java Programs</h3>
+                <p>A collection of Java programming exercises and solutions.</p>
+                <a href="https://github.com/" target="_blank" rel="noopener noreferrer">View Project ↗</a>
+            </article>
+
+            <article class="project-card reveal">
+                <div class="project-icon">🚀</div>
+                <h3>Future Project</h3>
+                <p>A new software development project coming soon.</p>
+                <a href="#contact">Know More ↗</a>
+            </article>
+        </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="experience">
+        <h2 class="section-title reveal">My <span>Journey</span></h2>
+
+        <div class="timeline reveal">
+            <div class="timeline-item">
+                <h3>Engineering Student</h3>
+                <p>Third Year | Present</p>
+                <p>Learning programming and software development.</p>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Thiranex Internship</h3>
+                <p>Internship Experience</p>
+                <p>Add your actual internship work, skills and achievements here.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+        <h2 class="section-title reveal">Contact <span>Me</span></h2>
+
+        <form id="contactForm" class="contact-form reveal">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" rows="6" placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+            <p id="formStatus" aria-live="polite"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
